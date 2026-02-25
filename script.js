@@ -1,5 +1,5 @@
 // DeepSeek API Configuration
-const DEEPSEEK_API_KEY = 'YOUR_DEEPSEEK_API_KEY'; // Sign up at platform.deepseek.com to get one
+const DEEPSEEK_API_KEY = 'sk-cd7ede202337402babfc67155b6a4cac'; // Sign up at platform.deepseek.com to get one
 const API_URL = 'https://api.deepseek.com/v1/chat/completions';
 
 // DOM Elements
